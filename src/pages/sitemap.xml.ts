@@ -18,7 +18,7 @@ export const GET: APIRoute = async ({ site }) => {
   const entries = await getCollection("entries", ({ data }) => !data.draft);
   const flexiblePages = await getCollection(
     "flexiblePages",
-    ({ data }) => !data.draft,
+    ({ data }) => !data.draft && data.path.replace(/^\/+|\/+$/g, "") !== "traffic-sim",
   );
   const tags = await getCollection("tags");
   const sectionRegistry = createJournalSectionRegistry(await getCollection("journalSections"));

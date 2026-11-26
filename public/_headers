@@ -23,3 +23,10 @@ https://angrysquirrel.org/*
 
 /.well-known/security.txt
   Content-Type: text/plain; charset=utf-8
+
+# Direct-link-only traffic study and its downloadable assets.
+/traffic-sim/
+  X-Robots-Tag: noindex, nofollow
+
+/traffic-sim/*
+  X-Robots-Tag: noindex, nofollow

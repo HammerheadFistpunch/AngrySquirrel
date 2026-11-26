@@ -68,6 +68,8 @@ These correspond to the Video, Photography, Software, and Demos and Applets port
 
 A `journal/` organizational folder also exists under `src/content/flexible-pages/`; inspect each document's explicit `path` before assuming its public URL.
 
+The direct-link-only `/traffic-sim/` Custom Page lives in `src/content/flexible-pages/traffic-sim.md`; its interactive view, report, chart, and CSV live in `public/traffic-sim/`. It is not in navigation or the sitemap. `public/_headers` applies `X-Robots-Tag: noindex, nofollow` to this path and its assets. This is public content accessible to anyone with its URL, not authentication-protected material.
+
 ## 4. TinaCMS map
 
 ```text

@@ -21,20 +21,22 @@ This community study looks at the mixed use proposal at **10165 S. 1300 East**, 
 
 ## What the scenarios suggest
 
-The central PM illustration assumes **60% of westbound vehicles turn left** to go south on 1300 East and **20 occupied off-site parking spaces**. Neither input has been measured. The 95th queue is the model's output at the assumed westbound left pocket.
+The central PM illustration assumes **60% of westbound vehicles turn left** to go south on 1300 East and **20 occupied off-site parking spaces**. Neither input has been measured. The 95th queue is the model's output at the assumed westbound left pocket. Case 6 also assumes inbound left turns **from 1300 East onto Buttercup**, equal to 25% of the modeled local route pool; that share has not been counted.
 
 | Street configuration | Westbound left-turn wait | Westbound queue, 95th percentile |
 | --- | ---: | ---: |
 | Before skybridge: former Buttercup signal, matched assumed demand | 40 sec | 175 ft |
-| Current: skybridge, no Buttercup vehicle signal | 48 sec | 216 ft |
-| Mixed use added | 56 sec | 317 ft |
-| Mixed use + gas station signal | 55 sec | 313 ft |
-| Mixed use + gas signal + median restricting both shopping-center left turns | 72 sec | 662 ft |
-| Full project + Buttercup vehicle signal restored, skybridge retained | 48 sec | 216 ft |
+| Case 2 — Today (before construction): skybridge, no Buttercup vehicle signal | 48 sec | 216 ft |
+| Case 3 — New construction only | 56 sec | 317 ft |
+| Case 4 — + Smith's gas station light | 55 sec | 313 ft |
+| Case 5 — + Concrete median on Sego Lily, restricting both shopping-center left turns | 72 sec | 662 ft |
+| Case 6 — + Buttercup light restored, keeping construction, gas light, median and skybridge | 48 sec | 216 ft |
 
 The sharp change in the median case depends on an **unmeasured** westbound left-turn share. With the same assumed 20 off-site parked cars, that case's modeled PM queue ranges from **253 ft at 55% turning left to 2,222 ft at 65%**. It is a sensitivity warning, not a forecast that a 2,222-foot queue will occur.
 
-At elementary dismissal, the model's linked Ridgemark road passages change from **216 vehicles/hour today** to **240 with the full project and median**, then to **199 if Buttercup's vehicle signal is restored**. Within that total, assumed local exit routes through the elementary school zone change from **76 to 36/hour** between the last two cases. Buttercup frontage traffic rises from **299 to 339/hour**, so that alternative also needs careful review of children walking through the library area. Counts on connected roads can include the same vehicle more than once and should not be added together as unique trips. The exposure index in the report is not a crash or injury probability.
+At elementary dismissal, the model's linked Ridgemark road passages change from **216 vehicles/hour today** to **240 in Case 5**, then to **199 in Case 6**. Within that total, assumed local exit routes through the elementary school zone change from **76 to 36/hour** between Cases 5 and 6. Case 6 includes **40 assumed left turns/hour from 1300 East onto Buttercup** at dismissal and **35/hour in the PM commute**. Buttercup frontage traffic rises from **299 to 379/hour** at dismissal, and the library approach from **167 to 177/hour**. The modeled inbound left turn waits about **32 seconds PM**; it is a separate turn screen and does not calculate the 1300 East through queue.
+
+The combined local-road exposure index is cumulative across Ridgemark, Petunia, Buttercup frontage, and the library approach, with Case 2 = **100**: Case 5 = **114.9**, Case 6 = **107.0**. The library component alone rises from **104.5** in Case 5 to **110.8** in Case 6. We do not know which route inbound Buttercup trips would previously have taken, so the added local counts may double count traffic across the network. Linked-road counts can also include the same vehicle twice. The index is not a crash or injury probability.
 
 ## What remains to be decided
 
@@ -44,7 +46,7 @@ The most useful next step is to ask the city transportation engineer and plannin
 
 ## Measurements to request
 
-1. Fifteen-minute westbound left, through, and right turn counts at Sego Lily and 1300 East during school arrival, each dismissal period, and PM commute; actual left-pocket storage, signal phases, and 95th-percentile queue tails.
+1. Fifteen-minute westbound left, through, and right turn counts at Sego Lily and 1300 East, plus turns in both directions at Buttercup and 1300 East, during school arrival, each dismissal period, and PM commute; actual left-pocket storage, signal phases, and 95th-percentile queue tails.
 2. Counts of routes through Petunia and Ridgemark, including school-zone crossings and vehicles headed to the library and bridge.
 3. Occupied on-street spaces, retail and residential parking demand, parking-search trips, and the final approved parking supply.
 4. A connected analysis of the Sego Lily, gas station, and potential Buttercup signals, including spillback, truck movements, and school safety.
